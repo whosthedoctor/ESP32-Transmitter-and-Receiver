@@ -148,3 +148,12 @@ Uploaded all files:
 <img width="1295" height="715" alt="Screenshot 2026-11-25 at 3 22 38 PM" src="https://github.com/user-attachments/assets/fec6ea09-6525-4624-951a-d194fa8e6b6e" />
 
 **Total time spent: 5h**
+
+## December 4, 2026
+Fixed some reviewer notes and used the datasheet from SemTech for generator.
+
+<img width="1045" height="534" alt="Screenshot 2026-12-04 at 8 59 38 PM" src="https://github.com/user-attachments/assets/39ac4d8f-90d1-42a4-acc2-c968d5c60d9b" />
+
+<img width="1063" height="563" alt="Screenshot 2026-12-04 at 9 00 01 PM" src="https://github.com/user-attachments/assets/389f9fc0-7b11-4ee5-85f8-d1caab0d74e7" />
+
+**Total time spent: 2h**
