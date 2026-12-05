@@ -555,9 +555,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "v10/",
+      "plot": "v11/",
       "specctra_dsn": "",
-      "step": "v8",
+      "step": "v10/ESPNOW Reciever and Transmitter.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
