@@ -56,7 +56,7 @@ Gerbers and drill files are in `PCB Gerbers/`.
 
 
 ## BOM
-[BOM.csv](https://github.com/user-attachments/files/35434525/BOM.csv)
+[BOM.csv](BOM.csv)
 
 ## Additional Notes
 Although this is a kind of uneventful and not world-changing project like some of the other ones, it was quite fun. A lot of my projects got rejected already :'(
