@@ -73,10 +73,6 @@ I couldn't match the lapse times, as I work sporadically (work for 5 minutes, th
 
 Really expensive because JLCPCB can't do any less than a 5 pack of boards.
 
-## No Fixes Needed Notes
-
-These were fixed.
-
 ## Test Code
 
 **UNTESTED**
