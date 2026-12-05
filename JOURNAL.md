@@ -157,3 +157,12 @@ Fixed some reviewer notes and used the datasheet from SemTech for generator.
 <img width="1063" height="563" alt="Screenshot 2026-12-04 at 9 00 01 PM" src="https://github.com/user-attachments/assets/389f9fc0-7b11-4ee5-85f8-d1caab0d74e7" />
 
 **Total time spent: 2h**
+
+## December 5, 2026
+
+Tapered the ANT trace
+
+<img width="1080" height="630" alt="image" src="https://github.com/user-attachments/assets/955fdd3c-3f0b-4cba-b6d5-cc9a8ef0c693" />
+
+
+**Total time spent: 0.5h**
