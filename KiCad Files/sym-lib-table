@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "sx1280_missing")(type "KiCad")(uri "${KIPRJMOD}/sx1280_missing.kicad_sym")(options "")(descr ""))
+)
