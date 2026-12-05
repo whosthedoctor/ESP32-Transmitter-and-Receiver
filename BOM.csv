@@ -17,7 +17,7 @@ AP2112K-3.3TRG1,Part,1,,0.78,https://jlcpcb.com/partdetail/TECHPUBLIC-AP2112K_33
 52MHzcrystal2.0x1.6mm4-pad,Part,1,,0.90,https://jlcpcb.com/partdetail/JLYE-Y201652MEBCX/C54973959,JLYE,Grant,,Y2,Y201652MEBCX,C54973959,SMD2016-4P Crystals ROHS,9
 SMA female edge-mount connector,Part,1,,10.99,https://www.amazon.com/dp/B09V5811S7?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=ZDD5HJJ36HSXP2ZYMC3M&th=1,Superbat,Grant,,J2,B09V5811S7,Hand-soldered (Amazon),"0.062 inch (1.6mm) straight end launch, gold-plated, 10-pack (covers 5 boards + 5 spare)",10
 "2.4GHz antenna, SMA male",Part,1,,20.04,https://www.amazon.com/BOOBRIE-Antenna-802-11b-Aerial-Wireless/dp/B0991PKTDL,BOOBRIE,Grant,,ANT1,B0991PKTDL,Amazon,"3 x 2-pack (5 boards + 1 spare), $6.68/pack",6
-PCB fabrication,PCB,,,38.89,https://jlcpcb.com/capabilities/pcb-capabilities,JLCPCB,Grant,,PCB-FAB,v10 (gerbers_Y8),N/A,"5x, green, 1.6mm, ENIG",5
-"Standard PCBA, top side",Part,,,60.65,https://jlcpcb.com/pcb-assembly,JLCPCB,Grant,,PCBA,v10 (SMT026120560465),N/A,Assembly fees only (JLCPCB PCBA $93.26 minus the $32.61 of parts listed above),5
-Estimated shipping to US,Shipping,,,25.51,https://jlcpcb.com/,JLCPCB,Grant,,SHIPPING,N/A,N/A,"0.41 kg, UPS Express Saver (DDP)",1
-Total,,,,188.70,,,,,,,,,
+PCB fabrication,PCB,,,38.89,https://jlcpcb.com/capabilities/pcb-capabilities,JLCPCB,Grant,,PCB-FAB,v11 (gerbers_Y10),N/A,"5x, green, 1.6mm, ENIG",5
+"Standard PCBA, top side",Part,,,60.65,https://jlcpcb.com/pcb-assembly,JLCPCB,Grant,,PCBA,v11 (SMT026120562761),N/A,Assembly fees only (JLCPCB PCBA $93.26 minus the $32.61 of parts listed above),5
+Estimated shipping to US,Shipping,,,25.08,https://jlcpcb.com/,JLCPCB,Grant,,SHIPPING,N/A,N/A,"0.41 kg, UPS Express Saver (DDP)",1
+Total,,,,188.27,,,,,,,,,
