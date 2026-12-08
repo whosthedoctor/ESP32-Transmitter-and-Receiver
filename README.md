@@ -73,6 +73,7 @@ I couldn't match the lapse times, as I work sporadically (work for 5 minutes, th
 
 Really expensive because JLCPCB can't do any less than a 5 pack of boards.
 
+There is no inductor between the two DCC on U1 (The SX1280), because the software will run the chip in LDO mode, which does not require the inductor, in favor of making it smaller.
 ## Test Code
 
 **UNTESTED**
