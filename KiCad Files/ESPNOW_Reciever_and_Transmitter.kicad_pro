@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|70967500|24935000|e56513d4-bf6b-4fe3-b8fa-b79e1a22d204|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -555,9 +550,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "v11/",
+      "plot": "v12/",
       "specctra_dsn": "",
-      "step": "v10/ESPNOW Reciever and Transmitter.step",
+      "step": "v12/ESPNOW Reciever and Transmitter.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
