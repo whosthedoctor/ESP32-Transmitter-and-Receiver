@@ -10,7 +10,8 @@
 #define PIN_TXEN  25
 #define PIN_RXEN  26
 
-SX1280 radio = new Module(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+Module radioModule(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+SX1280 radio(&radioModule);
 
 volatile bool packetReady = false;
 
@@ -26,6 +27,15 @@ void setup() {
   int state = radio.begin(2400.0, 812.5, 9, 7, RADIOLIB_SX128X_SYNC_WORD_PRIVATE, 0);
   if (state != RADIOLIB_ERR_NONE) {
     Serial.print("SX1280 init failed, code ");
+    Serial.println(state);
+    while (true) delay(1000);
+  }
+  // No DC-DC inductor on this board, so switch the SX1280 back to LDO mode.
+  // RadioLib's begin() sets DC-DC mode, and has no LDO setter, so send the command directly.
+  uint8_t regulator = RADIOLIB_SX128X_REGULATOR_LDO;
+  state = radioModule.SPIwriteStream(RADIOLIB_SX128X_CMD_SET_REGULATOR_MODE, &regulator, 1);
+  if (state != RADIOLIB_ERR_NONE) {
+    Serial.print("LDO mode failed, code ");
     Serial.println(state);
     while (true) delay(1000);
   }
