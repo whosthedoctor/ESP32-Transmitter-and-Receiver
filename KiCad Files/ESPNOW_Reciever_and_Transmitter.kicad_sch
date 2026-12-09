@@ -3525,7 +3525,7 @@
 	)
 	(no_connect
 		(at 91.44 113.03)
-		(uuid "25096ff0-3c86-45cf-880e-dfb77f2ee9b3")
+		(uuid "310fd2e1-ed74-48e9-8fde-f98cf2eaa414")
 	)
 	(no_connect
 		(at 127 144.78)
@@ -4211,6 +4211,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 135.89) (xy 140.97 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72984308-f97a-40c2-966a-c651af7d6534")
+	)
+	(wire
+		(pts
 			(xy 111.76 64.77) (xy 62.23 64.77)
 		)
 		(stroke
@@ -4428,6 +4438,16 @@
 			(type default)
 		)
 		(uuid "9d7b037c-6e8b-4d9b-9113-f164372754d9")
+	)
+	(wire
+		(pts
+			(xy 82.55 77.47) (xy 88.9 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9df5ebd9-41d2-4666-9b9d-8fc69744ca55")
 	)
 	(wire
 		(pts
@@ -4781,6 +4801,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 143.51) (xy 143.51 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3e6c197-8bd1-4a6a-bb6b-3244f288253d")
+	)
+	(wire
+		(pts
 			(xy 72.39 127) (xy 99.06 127)
 		)
 		(stroke
@@ -4971,7 +5001,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 160.02) (xy 140.97 119.38)
+			(xy 140.97 160.02) (xy 140.97 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4998,6 +5028,16 @@
 			(type default)
 		)
 		(uuid "f4de60e0-8b92-4e96-bb75-f3e484d70323")
+	)
+	(wire
+		(pts
+			(xy 140.97 135.89) (xy 143.51 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6dbe8b3-d180-4b93-bb4a-5dddce7e62cd")
 	)
 	(wire
 		(pts
@@ -5556,6 +5596,88 @@
 			(project "ESPNOW Reciever and Transmitter"
 				(path "/26a59846-82bb-42de-82e0-2a5e67f74f4a"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_US")
+		(at 143.51 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1867c1d9-f50f-46fb-af72-c4dccc658d7b")
+		(property "Reference" "C15"
+			(at 147.32 138.6839 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 pF"
+			(at 147.32 141.2239 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, US symbol"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d43858b-6ead-4b75-87a0-3a43447d6734")
+		)
+		(pin "1"
+			(uuid "7735d8d4-441f-4c3f-bccd-befe1e217b3c")
+		)
+		(instances
+			(project "ESPNOW Reciever and Transmitter"
+				(path "/26a59846-82bb-42de-82e0-2a5e67f74f4a"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -7653,7 +7775,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 81.28 77.47 270)
+		(at 74.93 77.47 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7663,7 +7785,7 @@
 		(dnp no)
 		(uuid "a326fafa-773a-4cf1-9cc4-5ca7dcc484e1")
 		(property "Reference" "#PWR022"
-			(at 74.93 77.47 0)
+			(at 68.58 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7674,7 +7796,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 77.47 77.47 0)
+			(at 71.12 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7684,7 +7806,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 81.28 77.47 0)
+			(at 74.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7695,7 +7817,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 81.28 77.47 0)
+			(at 74.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7706,7 +7828,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 77.47 0)
+			(at 74.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9272,7 +9394,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_US")
-		(at 85.09 77.47 90)
+		(at 78.74 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9282,7 +9404,7 @@
 		(dnp no)
 		(uuid "ee48bddb-8809-4fd4-8934-8417497d3473")
 		(property "Reference" "C13"
-			(at 85.344 85.09 90)
+			(at 78.994 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9293,7 +9415,7 @@
 			)
 		)
 		(property "Value" "470nF"
-			(at 80.01 72.644 90)
+			(at 73.66 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9303,7 +9425,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 85.09 77.47 0)
+			(at 78.74 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9314,7 +9436,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 77.47 0)
+			(at 78.74 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9325,7 +9447,7 @@
 			)
 		)
 		(property "Description" "capacitor, US symbol"
-			(at 85.09 77.47 0)
+			(at 78.74 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
