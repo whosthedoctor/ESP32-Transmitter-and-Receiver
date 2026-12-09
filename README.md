@@ -97,7 +97,8 @@ Both use [RadioLib](https://github.com/jgromes/RadioLib) and the J1 pins above. 
 #define PIN_TXEN  25
 #define PIN_RXEN  26
 
-SX1280 radio = new Module(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+Module radioModule(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+SX1280 radio(&radioModule);
 
 const int8_t TX_POWER_DBM = 0;
 
@@ -113,6 +114,13 @@ void setup() {
   int state = radio.begin(2400.0, 812.5, 9, 7, RADIOLIB_SX128X_SYNC_WORD_PRIVATE, TX_POWER_DBM);
   if (state != RADIOLIB_ERR_NONE) {
     Serial.print("SX1280 init failed, code ");
+    Serial.println(state);
+    while (true) delay(1000);
+  }
+  uint8_t regulator = RADIOLIB_SX128X_REGULATOR_LDO;
+  state = radioModule.SPIwriteStream(RADIOLIB_SX128X_CMD_SET_REGULATOR_MODE, &regulator, 1);
+  if (state != RADIOLIB_ERR_NONE) {
+    Serial.print("LDO mode failed, code ");
     Serial.println(state);
     while (true) delay(1000);
   }
@@ -148,7 +156,8 @@ void loop() {
 #define PIN_TXEN  25
 #define PIN_RXEN  26
 
-SX1280 radio = new Module(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+Module radioModule(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
+SX1280 radio(&radioModule);
 
 volatile bool packetReady = false;
 
@@ -164,6 +173,13 @@ void setup() {
   int state = radio.begin(2400.0, 812.5, 9, 7, RADIOLIB_SX128X_SYNC_WORD_PRIVATE, 0);
   if (state != RADIOLIB_ERR_NONE) {
     Serial.print("SX1280 init failed, code ");
+    Serial.println(state);
+    while (true) delay(1000);
+  }
+  uint8_t regulator = RADIOLIB_SX128X_REGULATOR_LDO;
+  state = radioModule.SPIwriteStream(RADIOLIB_SX128X_CMD_SET_REGULATOR_MODE, &regulator, 1);
+  if (state != RADIOLIB_ERR_NONE) {
+    Serial.print("LDO mode failed, code ");
     Serial.println(state);
     while (true) delay(1000);
   }
