@@ -3,7 +3,7 @@ title: "ESP32 Transmitter and Receiver"
 github: "(https://github.com/whosthedoctor/ESP32-Transmitter-and-Receiver/)"
 description: "Create a Long Range transmitter for my ESP32 that can do standard radio and drone protocols, stable, low packet loss, and 40 km range"
 created_at: "2026-11-5"
-total_time: "17h"
+total_time: "18h"
 ---
 
 ## November 6, 2026: Finding Parts
@@ -164,5 +164,13 @@ Tapered the ANT trace
 
 <img width="1080" height="630" alt="image" src="https://github.com/user-attachments/assets/955fdd3c-3f0b-4cba-b6d5-cc9a8ef0c693" />
 
+
+**Total time spent: 0.5h**
+
+## December 8, 2026
+
+Made a change to the schematic and firmware, forcing LDO mode.
+
+<img width="437" height="385" alt="Screenshot 2026-12-08 at 8 41 57 PM" src="https://github.com/user-attachments/assets/16db6905-009e-4d12-bf02-912ab799a98d" />
 
 **Total time spent: 0.5h**
