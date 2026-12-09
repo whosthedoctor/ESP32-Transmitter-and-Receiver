@@ -4,7 +4,7 @@ Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,D
 0.8pF,Part,1,,0.35,https://jlcpcb.com/partdetail/Walsin_TechCorp-RF15N0R8A500/C172853,Walsin Tech Corp,Grant,,C5,RF15N0R8A500,C172853,0.8pF 50V NP0 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
 1.2pF,Part,2,,0.10,https://jlcpcb.com/partdetail/835274-GRM1555C1E1R2CA01D/C782152,Murata Electronics,Grant,,"C6, C18",GRM1555C1E1R2CA01D,C782152,1.2pF 25V C0G 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
 10nF,Part,1,,0.08,https://jlcpcb.com/partdetail/C15195,Samsung Electro-Mechanics,Grant,,C7,CL05B103KB5NNNC,C15195,10nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
-100pF,Part,1,,0.04,https://jlcpcb.com/partdetail/C1546,FH (Guangdong Fenghua Advanced Tech),Grant,,C12,0402CG101J500NT,C1546,100pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
+100pF,Part,2,,0.04,https://jlcpcb.com/partdetail/C1546,FH (Guangdong Fenghua Advanced Tech),Grant,,"C12, C15",0402CG101J500NT,C1546,100pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
 470nF,Part,1,,0.40,https://jlcpcb.com/partdetail/93554-CL05A474KA5NNNC/C92361,Samsung Electro-Mechanics,Grant,,C13,CL05A474KA5NNNC,C92361,25V 470nF X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
 0.5pF,Part,1,,0.05,https://jlcpcb.com/partdetail/Walsin_TechCorp-0402N0R5C500CT/C152789,Walsin Tech Corp,Grant,,C19,0402N0R5C500CT,C152789,0.5pF 50V NP0 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS,20
 LEDred,Part,1,,0.45,https://jlcpcb.com/partdetail/LiteOn-LTSTC281KRKT/C364556,Lite-On,Grant,,D1,LTST-C281KRKT,C364556,-30℃~+85℃ 130° 18mcd~54mcd 20mA 2V 62.5mW 631nm 639nm Discrete Diode Red Water Clear 0402 LED Indication - Discrete ROHS,11
@@ -17,7 +17,7 @@ AP2112K-3.3TRG1,Part,1,,0.78,https://jlcpcb.com/partdetail/TECHPUBLIC-AP2112K_33
 52MHzcrystal2.0x1.6mm4-pad,Part,1,,0.90,https://jlcpcb.com/partdetail/JLYE-Y201652MEBCX/C54973959,JLYE,Grant,,Y2,Y201652MEBCX,C54973959,SMD2016-4P Crystals ROHS,9
 SMA female edge-mount connector,Part,1,,10.99,https://www.amazon.com/dp/B09V5811S7?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=ZDD5HJJ36HSXP2ZYMC3M&th=1,Superbat,Grant,,J2,B09V5811S7,Hand-soldered (Amazon),"0.062 inch (1.6mm) straight end launch, gold-plated, 10-pack (covers 5 boards + 5 spare)",10
 "2.4GHz antenna, SMA male",Part,1,,20.04,https://www.amazon.com/BOOBRIE-Antenna-802-11b-Aerial-Wireless/dp/B0991PKTDL,BOOBRIE,Grant,,ANT1,B0991PKTDL,Amazon,"3 x 2-pack (5 boards + 1 spare), $6.68/pack",6
-PCB fabrication,PCB,,,38.89,https://jlcpcb.com/capabilities/pcb-capabilities,JLCPCB,Grant,,PCB-FAB,v11 (gerbers_Y10),N/A,"5x, green, 1.6mm, ENIG",5
-"Standard PCBA, top side",Part,,,60.65,https://jlcpcb.com/pcb-assembly,JLCPCB,Grant,,PCBA,v11 (SMT026120562761),N/A,Assembly fees only (JLCPCB PCBA $93.26 minus the $32.61 of parts listed above),5
+PCB fabrication,PCB,,,38.80,https://jlcpcb.com/capabilities/pcb-capabilities,JLCPCB,Grant,,PCB-FAB,v12 (gerbers_Y11),N/A,"5x, green, 1.6mm, ENIG",5
+"Standard PCBA, top side",Part,,,58.91,https://jlcpcb.com/pcb-assembly,JLCPCB,Grant,,PCBA,v12 (SMT026120960111),N/A,Assembly fees only (JLCPCB PCBA $91.53 minus the $32.62 of parts listed above),5
 Estimated shipping to US,Shipping,,,25.08,https://jlcpcb.com/,JLCPCB,Grant,,SHIPPING,N/A,N/A,"0.41 kg, UPS Express Saver (DDP)",1
-Total,,,,188.27,,,,,,,,,
+Total,,,,186.44,,,,,,,,,
