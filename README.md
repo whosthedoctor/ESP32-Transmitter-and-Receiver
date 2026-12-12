@@ -58,6 +58,21 @@ Gerbers and drill files are in `PCB Gerbers/`.
 ## BOM
 [BOM.csv](BOM.csv)
 
+### Budget cuts (Tier 4)
+To bring the project down to the Tier 4 grant ($50), these cuts were made to the original v13 order:
+
+- **Only 2 of the 5 PCBs are assembled.** JLCPCB's minimum PCB order is 5, but assembly is paid per board, so 3 boards stay bare. Sacrifice: only 2 working modules (one transmitter, one receiver) and no spare assembled board.
+- **Economic PCBA instead of Standard, LeadFree HASL instead of ENIG.** Sacrifice: HASL pads are less flat than ENIG, which is slightly harder on the fine-pitch QFN chips (U1, U2).
+- **Status LED (D1) and its resistor (R1) removed.** Sacrifice: no power indicator on the board. The radio works the same.
+- **C13 changed from 470 nF (extended part) to 1 µF (basic part, C52923), same 0402 footprint.** Sacrifice: Semtech's LDO-mode reference design uses 470 nF here; 1 µF is a decoupling cap next to the 10 nF and is expected to be fine, but it is off the reference value and untested.
+- **L2 changed to Murata LQW15AN2N5C00D (C703121).** Not a cut: the original Sunlord part (C778764) was removed from JLCPCB's library. Same 2.5 nH spec.
+- **Slowest shipping** (Global Standard, 8-10 business days) instead of UPS (2-4 days).
+- **One antenna 2-pack instead of three** (one antenna per assembled board).
+
+The 9 remaining extended parts (C5, C6/C18, C19, L1, L2, U1, U2, U3, Y2) are the RF tuning parts and the core chips, and have no basic replacements.
+
+**Funding:** the total is $70.08 before tax ($52.41 JLCPCB + $17.67 Amazon). The grant covers $50. Dr. Who pays the remaining $20.08 ($2.41 JLCPCB overage + the Amazon parts) plus all sales tax. The JLCPCB coupon ($9) is an estimate until checkout.
+
 ## Additional Notes
 Although this is a kind of uneventful and not world-changing project like some of the other ones, it was quite fun. A lot of my projects got rejected already :'(
 
