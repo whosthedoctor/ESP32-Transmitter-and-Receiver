@@ -95,7 +95,7 @@ There is no inductor between the two DCC on U1 (The SX1280), because the softwar
 
 No Hackatime, as it's a pretty short and basic script.
 
-Both use [RadioLib](https://github.com/jgromes/RadioLib) and the J1 pins above. Radio settings (2400 MHz, 812.5 kHz BW, SF9, CR 4/7) must match on both boards.
+Both use [RadioLib](https://github.com/jgromes/RadioLib) and the J1 pins above. Radio settings (2440 MHz, 812.5 kHz BW, SF9, CR 4/7) must match on both boards.
 
 ### Transmitter
 
