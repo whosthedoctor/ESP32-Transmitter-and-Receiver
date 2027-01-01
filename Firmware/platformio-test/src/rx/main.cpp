@@ -25,7 +25,7 @@ void setup() {
   SPI.begin(PIN_SCK, PIN_MISO, PIN_MOSI, PIN_NSS);
   radio.setRfSwitchPins(PIN_RXEN, PIN_TXEN);
 
-  int state = radio.begin(2400.0, 812.5, 9, 7, RADIOLIB_SX128X_SYNC_WORD_PRIVATE, 0);
+  int state = radio.begin(2440.0, 812.5, 9, 7, RADIOLIB_SX128X_SYNC_WORD_PRIVATE, 0);
   if (state != RADIOLIB_ERR_NONE) {
     Serial.print("SX1280 init failed, code ");
     Serial.println(state);
