@@ -14,7 +14,7 @@
 Module radioModule(PIN_NSS, PIN_DIO1, PIN_RST, PIN_BUSY);
 SX1280 radio(&radioModule);
 
-const int8_t TX_POWER_DBM = -18;  // the RFX2401C adds about 25 dB; never set above 0
+const int8_t TX_POWER_DBM = -18;
 
 uint32_t counter = 0;
 
